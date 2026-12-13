@@ -15,6 +15,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[Mona] "
@@ -36,11 +37,13 @@ Use the web-fetch tool to review:
 
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
 Select only useful, recent information that helps developers learn GitHub
 faster. Update `site/content/github-info.md` with concise, practical content.
-Attribute information from the GitHub Blog or GitHub Changelog to its source,
-and do not add claims that the sources do not support.
+Attribute information to its source, whether the GitHub Blog, GitHub Changelog,
+or Awesome Copilot workflows, and do not add claims that the sources do not
+support.
 
 If there is no worthwhile, well-supported update, do not change the file; call
 `noop` with a brief reason. Otherwise, open a draft pull request for Mona to
